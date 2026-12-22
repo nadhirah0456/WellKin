@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "247804611130",
+    "project_id": "wellkin-55486",
+    "storage_bucket": "wellkin-55486.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:247804611130:android:1d838e1e4e42edfe290303",
+        "android_client_info": {
+          "package_name": "com.example.wellkin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyATYtyTqLjPStfs863FHTSLFhxTTKTozjM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
